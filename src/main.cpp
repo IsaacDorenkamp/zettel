@@ -118,7 +118,8 @@ static const set<Version> BW_COMPATIBLE = {
     Version{1, 1, 0},
     Version{1, 2, 0},
     Version{1, 3, 0},
-    Version{1, 3, 1}
+    Version{1, 3, 1},
+    Version{1, 3, 2}
 };
 
 int main(int argc, char **argv) {

@@ -34,3 +34,7 @@ v1.3.2
 ------
 - Fixed bug where `zettel edit` strips tags, leaving only those explicitly added by the command.
 - Added "-d" as an alias for "--details-only" on `zettel edit`
+
+v1.4.0
+------
+- Added support for Unicode characters in zettels
