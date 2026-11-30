@@ -1,3 +1,4 @@
+#include <clocale>
 #include <filesystem>
 #include <iostream>
 #include <sstream>
@@ -121,6 +122,8 @@ static const set<Version> BW_COMPATIBLE = {
 };
 
 int main(int argc, char **argv) {
+    setlocale(LC_ALL, "");
+
     logs::putHandler("default", make_shared<logs::StreamLogHandler>(&cout, true));
 
     argparse::ArgumentParser program("zettel", ZETTEL_VERSION);
